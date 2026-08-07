@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Valorant",
+        "genre": "shooting",
+        "rating": 9
+    },
+    {
+        "name": "Street Fighter",
+        "genre": "action",
+        "rating": 8
+    },
+    {
+        "name": "Minecraft",
+        "genre": "sandbox",
+        "rating": 10
+    }
+]
