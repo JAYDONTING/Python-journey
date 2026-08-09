@@ -44,7 +44,7 @@ def game_add(games):
           print("Game added successfully")
           break
         else:
-            print("Invalid rating.Type again.")
+            print("Invalid rating.Try again.")
 
 #This function is for user to search for the game they want
 def game_search(games):
